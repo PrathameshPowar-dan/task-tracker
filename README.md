@@ -2,12 +2,14 @@
 
 Manage tasks, track time with a real-time timer, and review a daily productivity summary.
 
-> Live demo: _TBD_ · Demo login: `demo@example.com` / `Demo@1234`
+> Live demo: [Click Me](https://frontend-gamma-seven-60.vercel.app/login)
+Demo login: `demo@example.com` / `Demo@1234`
+NOTE: "The backend is on a free tier and may take about a minute to wake on the first request."
 
 ## Repo layout
 ```
 backend/    Express + TypeScript + Prisma (PostgreSQL) REST API
-frontend/   Next.js app (coming next)
+frontend/   Next.js app
 ```
 
 ## Backend: local setup
